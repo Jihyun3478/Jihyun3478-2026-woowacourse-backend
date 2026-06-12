@@ -47,7 +47,7 @@
 | [방탈출 사용자 예약](https://github.com/Jihyun3478/spring-roomescape-member/tree/step2) | [러키](https://github.com/Jiihyun) | [PR](https://github.com/woowacourse/spring-roomescape-member/pull/357) | [PR](https://github.com/woowacourse/spring-roomescape-member/pull/458)
 | [방탈출 인증/인가](https://github.com/Jihyun3478/spring-roomescape-auth/tree/step1) | - | [PR](https://github.com/woowacourse/spring-roomescape-auth/pull/28) | - |
 | [방탈출 예약 대기](https://github.com/Jihyun3478/spring-roomescape-waiting/tree/step2) | [맥스](https://github.com/simhokyung) | [PR](https://github.com/woowacourse/spring-roomescape-waiting/pull/381) | [PR](https://github.com/woowacourse/spring-roomescape-waiting/pull/450) |
-| [AWS 배포]() | - | - | - |
+| [AWS 배포] | - | [실제 웹앱 링크](http://43.203.128.150:8080/) | - |
 | [글쓰기]() | - | - | - |
 
 <br>
@@ -90,39 +90,27 @@
 <br/> -->
 
 ## 👨‍👨‍👦‍👦 활동
-#### 1. 엔비디아 NIM API를 활용한 데일리로그 작성
+### 1. 스터디
+#### CS 스터디 - CS 관련 주제에 대한 발표를 통해 깊이 있는 학습을 진행합니다.
+[깃허브 링크](https://github.com/woowacourse-8th-cs-study/cs-study/tree/main)
+[Connection Pool, 어떻게 동작하고 어떻게 설정해야 할까? - DBCP와 HikariCP의 차이부터 Pool 사이즈 실험까지](https://ooooo)
+
+<br>
+
+#### 알고리즘 스터디
+
+
+<br>
+
+#### 영어회화 스터디
+
+
+<br>
+
+### 2. 엔비디아 NIM API를 활용한 데일리로그 작성
 [Github](https://github.com/Jihyun3478/woowa-growth-log)
 
-<!-- #### 1. 테코톡
-[JPA N+1 ] 진행 예정입니다.
+<br>
 
-<img width="236" alt="스크린샷 2022-10-12 오후 2 24 44" src="https://user-images.githubusercontent.com/26570275/195396085-7dabfaf6-5eec-432a-a777-c49c812b0b0b.png">
-
-
-<br/>
-
-#### 2. 인터뷰 챌린지
-
-[리뷰어 인터뷰 MC](https://www.youtube.com/watch?v=DXmDGJDNTT4&t=28s)
-
-<img width="400" src="https://user-images.githubusercontent.com/26570275/195393987-3d2f48ac-df44-4de9-9544-ad42864e60d6.png">
-
-
-#### 3. 프롤로그
-- [전체 작업 내역](https://github.com/woowacourse/prolog/issues?q=assignee%3Aher0807+)
-
-
-1.성취감 증진을 위한 배지 제작
-- [프롤로그 배지 서비스 제작](https://github.com/woowacourse/prolog/issues?q=%EB%B1%83%EC%A7%80+)
-- [프롤로그 배지 서비스 리팩터링](https://github.com/woowacourse/prolog/pull/950)
-
-
-<img width="400" src="https://user-images.githubusercontent.com/26570275/195392589-5d533d30-cef7-4215-9033-52e752be5495.png">
-
-<br/>
-
-2. 메타인지 향상을 위한 질답 플랫폼 개발
-- [질답 플랫폼 개발](https://github.com/woowacourse/prolog/pull/982)
-
-
-<img width="400" src="https://user-images.githubusercontent.com/26570275/195393437-f53843a7-abbc-47a9-beee-58aebf8e512d.png"> -->
+### 3. 테코톡
+진행 예정입니다.
