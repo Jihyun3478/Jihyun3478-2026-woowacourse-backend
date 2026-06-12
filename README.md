@@ -47,7 +47,7 @@
 | [방탈출 사용자 예약](https://github.com/Jihyun3478/spring-roomescape-member/tree/step2) | [러키](https://github.com/Jiihyun) | [PR](https://github.com/woowacourse/spring-roomescape-member/pull/357) | [PR](https://github.com/woowacourse/spring-roomescape-member/pull/458)
 | [방탈출 인증/인가](https://github.com/Jihyun3478/spring-roomescape-auth/tree/step1) | - | [PR](https://github.com/woowacourse/spring-roomescape-auth/pull/28) | - |
 | [방탈출 예약 대기](https://github.com/Jihyun3478/spring-roomescape-waiting/tree/step2) | [맥스](https://github.com/simhokyung) | [PR](https://github.com/woowacourse/spring-roomescape-waiting/pull/381) | [PR](https://github.com/woowacourse/spring-roomescape-waiting/pull/450) |
-| [AWS 배포] | - | [실제 웹앱 링크](http://43.203.128.150:8080/) | - |
+| [AWS 배포] | - | [실제 웹앱 링크]() | - |
 | [글쓰기]() | - | - | - |
 
 <br>
