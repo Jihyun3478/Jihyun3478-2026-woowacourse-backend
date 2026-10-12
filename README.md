@@ -62,10 +62,15 @@
 - [x] 부하테스트와 모니터링 대시보드로 서비스 상태를 수치로 확인하며 운영합니다.
 - [x] 실제 사용자에게 배포하고, 활성 사용자와 핵심 지표를 정의해 관측합니다.
 
-#### 가치가챠 - 가챠샵을 지도에서 조회하고, 안 나온 가챠는 교환/거래할 수 있는 서비스
-<img width="40%" src=""/>
+#### [가치가챠](https://gachigacha.kro.kr/trade) - 가챠샵을 지도에서 조회하고, 안 나온 가챠는 교환/거래할 수 있는 서비스
+
 - [깃허브](https://github.com/woowacourse-teams/2026-gachi-gacha)
-- [서비스 링크](https://gachigacha.kro.kr/trade)
+
+<img width="800" height="420" alt="Gemini_Generated_Image_2ob1cy2ob1cy2ob1" src="https://github.com/user-attachments/assets/2ac01d2a-ff03-4bd9-911d-80830c9d6009" />
+<img width="800" height="420" alt="스크린샷 2026-10-12 오후 1 42 52" src="https://github.com/user-attachments/assets/2edd25a4-5a61-44e5-89b6-83cdcbbda986" />
+
+
+
 
 #### 스프린트
 |     | 깃허브 위키 링크 | 
